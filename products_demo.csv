@@ -1,0 +1,5 @@
+id,name,search_query,target_price,currency,retailers,include_keywords,exclude_keywords,active,last_notified_price,last_notified_at
+1,Informatics Book,book,30,USD,bookstoscrape,,,TRUE,13.99,2025-11-20 04:26:57 UTC
+2,Lenovo Laptop,lenovo laptop,900,USD,webscraper_laptops,,,TRUE,306.99,2025-11-20 04:26:59 UTC
+3,Touch Phone,phone,400,USD,webscraper_phones,,,TRUE,24.99,2025-11-20 04:27:01 UTC
+4,Organic Strawberry,strawberry,10,USD,scrapeme,strawb,,FALSE,,
